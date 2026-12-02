@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d29">
+  <meta name="description" content="Practical insights on websites, lead capture, booking, and AI tools for small businesses, from Smith Development Labs in Newtown Square, PA.">
+  <link rel="canonical" href="https://www.smithdevlabs.com/blog.html">
+  <title>Small Business Blog | Smith Development Labs</title>
+  <style>
+    :root{--ink:#101d29;--paper:#f6f7f4;--white:#fff;--cyan:#00a9df;--cyan-light:#b9efff;--line:#d9e1e3;--muted:#465c69}
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:32px}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:"Avenir Next",Avenir,"Segoe UI",sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-underline-offset:3px}
+    a:hover{color:#006b90}
+    :focus-visible{outline:3px solid #007da7;outline-offset:4px}
+    .skip-link{position:absolute;left:16px;top:-80px;z-index:10;padding:10px 16px;background:var(--white);color:var(--ink)}
+    .skip-link:focus{top:10px}
+    .container{width:min(100% - 48px,1100px);margin-inline:auto}
+    .site-header{background:var(--ink);color:var(--white);border-bottom:1px solid #39505f}
+    .site-header a:hover,.site-footer a:hover{color:var(--cyan-light)}
+    .site-header :focus-visible,.site-footer :focus-visible,.hero :focus-visible{outline-color:var(--cyan-light)}
+    .header-inner{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-size:15px;font-weight:800;letter-spacing:-.04em;line-height:1.2;text-decoration:none}
+    .brand small{display:block;margin-top:4px;color:var(--cyan-light);font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+    .header-links{display:flex;align-items:center;flex-wrap:wrap;gap:10px 25px;font-size:12px;font-weight:700}
+    .header-links a{display:inline-flex;align-items:center;min-height:44px;color:#d1dee3;text-decoration:none}
+    .header-links [aria-current="page"]{color:var(--cyan-light);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+    .header-links .contact-link{gap:16px;padding:9px 15px;border:1px solid #628194;border-radius:4px;color:var(--white);transition:background .2s,border-color .2s}
+    .header-links .contact-link:hover{background:#244054;border-color:var(--cyan-light)}
+    .hero{background:var(--ink);color:var(--white);padding:74px 0 82px}
+    .eyebrow{margin:0 0 20px;color:var(--cyan-light);font-size:11px;font-weight:800;letter-spacing:.17em;text-transform:uppercase}
+    .hero h1{max-width:860px;margin:0 0 23px;font-size:clamp(3rem,7vw,5.5rem);font-weight:700;line-height:1.06;letter-spacing:-.055em}
+    .hero h1 span{color:var(--cyan-light)}
+    .hero-copy{max-width:640px;margin:0;color:#d1dee3;font-size:18px;line-height:1.6}
+    .reading{max-width:900px;padding-block:58px 80px}
+    .section-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 25px;margin-bottom:23px}
+    .section-heading h2{margin:0;font-size:clamp(1.7rem,3vw,2.1rem);line-height:1.2;letter-spacing:-.045em}
+    .section-heading a{color:#006b90;font-size:13px;font-weight:700}
+    .article-surface{min-width:0;min-height:240px;padding:30px;background:var(--white);border:1px solid var(--line);border-top:3px solid var(--cyan)}
+    #soro-blog{scroll-margin-top:32px;overflow-wrap:anywhere}
+    #soro-blog .soro-blog{max-width:none;font-family:inherit;color:var(--ink)}
+    #soro-blog .soro-blog-card{border-color:var(--line);border-radius:6px}
+    #soro-blog .soro-blog-card:hover{border-color:#91b7c5}
+    #soro-blog .soro-blog-card-title,#soro-blog .soro-blog-article-title{color:var(--ink);letter-spacing:-.025em}
+    #soro-blog .soro-blog-card-excerpt,#soro-blog .soro-blog-card-date,#soro-blog .soro-blog-article-date,#soro-blog .soro-blog-empty,#soro-blog .soro-blog-loading{color:var(--muted)}
+    #soro-blog .soro-blog-article-content{color:var(--ink)}
+    #soro-blog .soro-blog-article-content a{color:#006b90;text-decoration:underline}
+    #soro-blog .soro-blog-error{color:#ae2525}
+    .embed-help{margin:25px 0;color:var(--muted);font-size:15px;line-height:1.7}
+    .embed-help a{color:#006b90;font-weight:700}
+    #soro-blog:not(:empty)+.embed-help{display:none}
+    .contact-note{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-top:36px;padding-top:27px;border-top:1px solid var(--line)}
+    .contact-note h2{margin:0 0 7px;font-size:20px;line-height:1.3;letter-spacing:-.035em}
+    .contact-note p{margin:0;color:var(--muted);font-size:14px}
+    .btn{display:inline-flex;justify-content:center;align-items:center;gap:20px;flex-shrink:0;min-height:52px;padding:13px 21px;border:1px solid var(--ink);border-radius:5px;background:var(--ink);color:var(--white);font-size:13px;font-weight:800;line-height:1.25;text-align:center;text-decoration:none;transition:background .2s}
+    .btn:hover{background:#244054;color:var(--white)}
+    .contact-link:active,.btn:active{transform:translateY(1px)}
+    .site-footer{background:var(--ink);color:var(--white)}
+    .footer-inner{display:flex;justify-content:space-between;align-items:start;gap:24px;padding-block:34px 42px}
+    .footer-inner strong{font-size:14px}
+    .footer-inner p{max-width:330px;margin:6px 0 0;color:#b9cbd4;font-size:12px}
+    .footer-links{display:flex;flex-wrap:wrap;gap:8px 23px;font-size:13px;font-weight:700}
+    .footer-links a{display:inline-flex;align-items:center;min-height:44px;color:#d1dee3}
+    @media(max-width:640px){.container{width:min(100% - 36px,1100px)}.header-inner{padding-block:19px;align-items:start;flex-direction:column;gap:17px}.header-links{width:100%;gap:10px 24px}.header-links .contact-link{margin-left:auto}.hero{padding:51px 0 60px}.hero-copy{font-size:16px}.reading{padding-block:36px 60px}.article-surface{padding:18px}.contact-note{align-items:start;flex-direction:column;gap:20px}.footer-inner{flex-direction:column}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.header-links .contact-link,#soro-blog .soro-blog-card,#soro-blog .soro-blog-back,#soro-blog .soro-blog-pager a{transition:none}#soro-blog .soro-blog-spinner{animation:none}}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="container header-inner" aria-label="Site navigation">
+      <a class="brand" href="./index.html">Smith Development Labs <small>Websites &amp; smarter business tools</small></a>
+      <div class="header-links"><a href="./index.html">Home</a><a href="./blog.html" aria-current="page">Blog</a><a class="contact-link" href="./index.html#contact">Let's talk <span aria-hidden="true">↗</span></a></div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="blog-heading"><div class="container"><p class="eyebrow">Ideas &amp; updates / the blog</p><h1 id="blog-heading">Ideas for a<br><span>smarter business.</span></h1><p class="hero-copy">Straightforward insights on websites, lead capture, booking, and AI tools. A little clarity for your next small-business decision.</p></div></section>
+    <section class="container reading" aria-labelledby="articles-heading">
+      <div class="section-heading"><h2 id="articles-heading">Latest articles</h2><a href="./index.html#paths">Explore what I do <span aria-hidden="true">↗</span></a></div>
+      <div class="article-surface">
+        <div id="soro-blog"></div>
+        <p class="embed-help">Articles load here automatically. If they don't appear, enable JavaScript or refresh the page. You can also <a href="./index.html#contact">get in touch with Mike</a>.</p>
+        <script src="https://app.trysoro.com/api/embed/75ff5d73-a57d-4851-a6e3-d710e96f524b" defer></script>
+      </div>
+      <aside class="contact-note" aria-labelledby="contact-heading"><div><h2 id="contact-heading">What could this look like for your business?</h2><p>Talk it through with Mike. No jargon, no pressure.</p></div><a class="btn" href="./index.html#contact">Let's talk <span aria-hidden="true">↗</span></a></aside>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><div><strong>Smith Development Labs</strong><p>Independent web design and connected business tools.<br>Newtown Square, PA · Serving businesses across the US.</p></div><nav class="footer-links" aria-label="Footer navigation"><a href="./index.html">Home</a><a href="./blog.html" aria-current="page">Blog</a><a href="./privacy.html">Privacy Policy</a><a href="./terms.html">Terms of Service</a></nav></div></footer>
+</body>
+</html>
