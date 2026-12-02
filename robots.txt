@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://www.smithdevlabs.com/sitemap.xml
+Sitemap: https://www.smithdevlabs.com/blog/sitemap.xml
